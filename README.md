@@ -2,7 +2,11 @@
 
 🎓 Applied Computer Science Student - Uniwersytet DSW Ideis Kraków
 
-💼 IT Support Administrator & Office Manager at Frozen Way S.A.
+🎮 QA Game Tester | Office Manager & IT Support Administrator at Frozen Way S.A.
+
+🐞 Experienced in game testing, bug analysis and reporting
+
+🛠️ Working with Unity, Git, GitHub, Fork, Notion and OBS Studio
 
 📊 Interested in Data Analytics and Business Intelligence
 
@@ -18,5 +22,7 @@
 
 - Improve SQL skills
 - Learn Python and Pandas
+- Develop advanced Excel skills
+- Expand my technical and analytical skills
 - Build data analysis projects
 - Start a career in Data Analytics
